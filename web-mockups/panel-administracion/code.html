@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed-variant":"#1a512f","error":"#ba1a1a","inverse-surface":"#27313f","surface-dim":"#d0dbed","on-secondary-fixed":"#00210d","surface-container-highest":"#d9e3f6","on-tertiary-fixed":"#2f1500","on-secondary-container":"#3f6e4c","inverse-on-surface":"#eaf1ff","surface-tint":"#336946","outline-variant":"#c0c9bf","on-surface-variant":"#414941","tertiary-container":"#7b4100","on-tertiary-container":"#ffb272","surface-container-low":"#eff4ff","on-tertiary":"#ffffff","tertiary-fixed-dim":"#ffb77d","on-background":"#121c2a","secondary-fixed":"#bbefc4","secondary-container":"#bbefc4","on-primary":"#ffffff","primary-fixed-dim":"#9ad4a8","surface-container":"#e6eeff","outline":"#717971","primary":"#064223","on-secondary-fixed-variant":"#215031","on-primary-container":"#96cfa4","on-surface":"#121c2a","tertiary-fixed":"#ffdcc3","primary-container":"#245a38","surface":"#f8f9ff","on-error":"#ffffff","surface-bright":"#f8f9ff","secondary-fixed-dim":"#a0d3aa","surface-container-high":"#dee9fc","on-error-container":"#93000a","secondary":"#396847","on-primary-fixed":"#00210e","error-container":"#ffdad6","on-secondary":"#ffffff","inverse-primary":"#9ad4a8","primary-fixed":"#b6f0c3","background":"#f8f9ff","tertiary":"#5a2e00","on-tertiary-fixed-variant":"#6e3900","surface-variant":"#d9e3f6","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-xs":"0.25rem","margin":"1.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["17px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}]}}}};</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex flex-col min-w-0 leading-tight"><span class="font-label-lg text-label-lg text-primary truncate tracking-tight">Corpus Náhuatl–Español</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase tracking-wider">Panel de Administración</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs rounded bg-surface-container-low flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Servidor de Campo Activo</span></div></div><nav class="flex-1 px-space-sm space-y-1 overflow-y-auto pt-space-xs pb-space-md" data-active-classes="bg-primary text-on-primary font-label-md"><a aria-current="page" class="flex items-center justify-between px-space-sm py-2 rounded transition-all group bg-primary text-on-primary font-label-md" data-path="resumen" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">dashboard</span><span class="font-label-md text-label-md">Resumen</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="usuarios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">group</span><span class="font-label-md text-label-md">Usuarios</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">142</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="especialistas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">verified_user</span><span class="font-label-md text-label-md">Especialistas</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-secondary-fixed text-on-secondary-fixed">28</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="registros-del-corpus" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">menu_book</span><span class="font-label-md text-label-md">Registros del corpus</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">12.4k</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="validaciones" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">fact_check</span><span class="font-label-md text-label-md">Validaciones</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">84</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="catalogos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">auto_stories</span><span class="font-label-md text-label-md">Catálogos</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="importaciones-de-datos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">cloud_sync</span><span class="font-label-md text-label-md">Importaciones de datos</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-error-container text-on-error-container">1</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="actividad-y-auditoria" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">history</span><span class="font-label-md text-label-md">Actividad y auditoría</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="configuracion" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">settings</span><span class="font-label-md text-label-md">Configuración</span></div></a></nav></div><div class="p-space-sm m-space-sm bg-surface-container-low rounded"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">database</span><span class="font-label-sm text-label-sm text-on-surface-variant">Corpus v2.4</span></div><span class="font-label-sm text-label-sm text-secondary font-semibold">Sincronizado</span></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-gutter shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain md:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Plataforma</span><span class="material-symbols-outlined text-[16px]">chevron_right</span><span class="text-on-surface font-semibold">Administración</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-72"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span><input class="w-full h-9 pl-9 pr-4 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Buscar términos, glosas, variantes..." type="text"/></div><button aria-label="Alertas operativas" class="relative w-9 h-9 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs py-1"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Admin General</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Dr. Arcos</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background px-gutter min-h-screen"><div class="flex flex-col w-full pb-space-xl">
+<!-- Encabezado de página y acciones de corte de sincronización -->
+<div class="flex flex-col md:flex-row md:items-end justify-between py-space-lg gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">monitoring</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Consola Central de Operación</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Panel de administración</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Supervisión operativa y métricas globales del corpus</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="bg-surface-container-lowest px-3 py-1.5 rounded-lg flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sincronización AWS S3: <strong class="text-on-surface font-semibold">En línea (3 min)</strong></span>
+</div>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-lg shadow-sm hover:bg-primary-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download_for_offline</span>
+        Exportar reporte mensual
+      </button>
+</div>
+</div>
+<!-- Banner informativo de consistencia móvil -->
+<div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg flex items-start gap-space-sm shadow-sm">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">info</span>
+<div class="flex-1">
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="font-semibold text-primary">Aviso de consistencia de datos:</strong> Los registros no sincronizados en dispositivos móviles de colaboradores no se contabilizan hasta su recepción en el servidor.
+      </p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">HASH: 4F9B..E201</span>
+</div>
+<!-- Rejilla de Métricas / KPIs Principales (8 tarjetas limpias) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md mb-space-xl">
+<!-- 1: Usuarios Activos -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Usuarios activos</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">trending_up</span>+12%
+        </span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary tracking-tight">48</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Colaboradores en campo</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">group</span>
+</div>
+</div>
+<!-- 2: Especialistas Activos -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Especialistas activos</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+          Al día
+        </span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary tracking-tight">6</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Asignaciones al corriente</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">verified</span>
+</div>
+</div>
+<!-- 3: Registros Recibidos en Servidor -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Registros en servidor</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">cloud_done</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary tracking-tight">1,420</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Audio verificado en AWS S3</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">database</span>
+</div>
+</div>
+<!-- 4: Pendientes de Validación -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Pendientes validación</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+          Cola activa
+        </span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-tertiary tracking-tight">184</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">En revisión por lingüistas</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">pending_actions</span>
+</div>
+</div>
+<!-- 5: Registros Aprobados -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Registros aprobados</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">task_alt</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-secondary tracking-tight">952</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Lingüísticamente validados</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">check_circle</span>
+</div>
+</div>
+<!-- 6: Registros Rechazados -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Registros rechazados</span>
+<span class="material-symbols-outlined text-error text-[20px]">cancel</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-error tracking-tight">86</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Con motivo registrado</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">block</span>
+</div>
+</div>
+<!-- 7: Correcciones Solicitadas -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Correcciones pedidas</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+          Retorno
+        </span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary-container tracking-tight">198</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Espera de nuevo audio</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">edit_note</span>
+</div>
+</div>
+<!-- 8: Lotes Importados -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Lotes importados</span>
+<span class="material-symbols-outlined text-primary text-[20px]">inventory_2</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary tracking-tight">5</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Datasets externos procesados</p>
+</div>
+<div class="absolute -right-2 -bottom-2 text-surface-container-high/40 pointer-events-none">
+<span class="material-symbols-outlined text-[64px]">folder_zip</span>
+</div>
+</div>
+</div>
+<!-- Sección de Analíticas Visuales -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-xl">
+<!-- Gráfico 1: Barras - Recepción de registros por semana (8 Semanas) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Recepción de registros por semana</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Evolución de carga directa y sincronizaciones offline (Últimas 8 semanas)</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 rounded-sm bg-primary"></span> Validados
+          </span>
+<span class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-3 h-3 rounded-sm bg-secondary-fixed"></span> Ingresados
+          </span>
+</div>
+</div>
+<!-- Contenedor del gráfico de barras SVG -->
+<div class="w-full h-56 pt-2">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 680 190">
+<!-- Guías de fondo horizontales -->
+<line class="text-surface-container-high" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="660" y1="20" y2="20"></line>
+<line class="text-surface-container-high" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="660" y1="65" y2="65"></line>
+<line class="text-surface-container-high" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="660" y1="110" y2="110"></line>
+<line class="text-surface-container-high" stroke="currentColor" stroke-width="1" x1="40" x2="660" y1="155" y2="155"></line>
+<!-- Eje Y labels -->
+<text class="text-on-surface-variant font-mono" fill="currentColor" font-size="10" text-anchor="end" x="32" y="24">250</text>
+<text class="text-on-surface-variant font-mono" fill="currentColor" font-size="10" text-anchor="end" x="32" y="69">180</text>
+<text class="text-on-surface-variant font-mono" fill="currentColor" font-size="10" text-anchor="end" x="32" y="114">90</text>
+<text class="text-on-surface-variant font-mono" fill="currentColor" font-size="10" text-anchor="end" x="32" y="158">0</text>
+<!-- Semanas 1 a 8 con barras dobles apiladas visualmente -->
+<!-- S1 -->
+<rect fill="#bbefc4" height="90" rx="3" width="22" x="75" y="65"></rect>
+<rect fill="#064223" height="70" rx="3" width="22" x="75" y="85"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="86" y="174">Sem 1</text>
+<!-- S2 -->
+<rect fill="#bbefc4" height="100" rx="3" width="22" x="145" y="55"></rect>
+<rect fill="#064223" height="75" rx="3" width="22" x="145" y="80"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="156" y="174">Sem 2</text>
+<!-- S3 -->
+<rect fill="#bbefc4" height="110" rx="3" width="22" x="215" y="45"></rect>
+<rect fill="#064223" height="85" rx="3" width="22" x="215" y="70"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="226" y="174">Sem 3</text>
+<!-- S4 -->
+<rect fill="#bbefc4" height="75" rx="3" width="22" x="285" y="80"></rect>
+<rect fill="#064223" height="50" rx="3" width="22" x="285" y="105"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="296" y="174">Sem 4</text>
+<!-- S5 -->
+<rect fill="#bbefc4" height="125" rx="3" width="22" x="355" y="30"></rect>
+<rect fill="#064223" height="103" rx="3" width="22" x="355" y="52"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="366" y="174">Sem 5</text>
+<!-- S6 -->
+<rect fill="#bbefc4" height="115" rx="3" width="22" x="425" y="40"></rect>
+<rect fill="#064223" height="90" rx="3" width="22" x="425" y="65"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="436" y="174">Sem 6</text>
+<!-- S7 -->
+<rect fill="#bbefc4" height="131" rx="3" width="22" x="495" y="24"></rect>
+<rect fill="#064223" height="111" rx="3" width="22" x="495" y="44"></rect>
+<text class="text-on-surface-variant font-label-sm" fill="currentColor" font-size="11" text-anchor="middle" x="506" y="174">Sem 7</text>
+<!-- S8 Actual -->
+<rect fill="#bbefc4" height="140" rx="3" width="22" x="565" y="15"></rect>
+<rect fill="#064223" height="123" rx="3" width="22" x="565" y="32"></rect>
+<text class="text-primary font-label-sm font-semibold" fill="currentColor" font-size="11" text-anchor="middle" x="576" y="174">Sem 8</text>
+</svg>
+</div>
+<div class="flex items-center justify-between pt-3 border-t-0 bg-surface-container-low/50 px-3 py-2 rounded-lg mt-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Promedio semanal del período: <strong class="text-on-surface font-semibold">177.5 registros</strong></span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">insights</span> Pico en semana 8 (238 rec.)
+        </span>
+</div>
+</div>
+<!-- Gráfico 2: Variantes Náhuatl declaradas (Dona visual) -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Variantes declaradas</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Distribución dialectal de las muestras recibidas</p>
+</div>
+<div class="relative flex items-center justify-center my-4">
+<!-- SVG Donut Chart -->
+<svg class="w-44 h-44 -rotate-90 transform" viewbox="0 0 120 120">
+<!-- Background track -->
+<circle cx="60" cy="60" fill="none" r="48" stroke="#e6eeff" stroke-width="16"></circle>
+<!-- Zongolica 78% (Circumference ~301.6 -> 78% = 235.2) -->
+<circle cx="60" cy="60" fill="none" r="48" stroke="#064223" stroke-dasharray="235.2 301.6" stroke-dashoffset="0" stroke-linecap="round" stroke-width="16"></circle>
+<!-- Huasteca 12% (12% = 36.2) -->
+<circle cx="60" cy="60" fill="none" r="48" stroke="#396847" stroke-dasharray="36.2 301.6" stroke-dashoffset="-235.2" stroke-width="16"></circle>
+<!-- No especificada 10% (10% = 30.2) -->
+<circle cx="60" cy="60" fill="none" r="48" stroke="#d9e3f6" stroke-dasharray="30.2 301.6" stroke-dashoffset="-271.4" stroke-linecap="round" stroke-width="16"></circle>
+</svg>
+<!-- Etiqueta central -->
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none text-center">
+<span class="font-headline-md text-headline-md text-primary font-bold">1,420</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Audios totales</span>
+</div>
+</div>
+<!-- Desglose de Variantes -->
+<div class="space-y-2">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-on-surface font-medium">Náhuatl de Zongolica</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold">78%</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="text-on-surface font-medium">Náhuatl de la Huasteca</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold">12%</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-surface-container-highest"></span>
+<span class="text-on-surface-variant font-medium">No especificada / En revisión</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-bold">10%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sección Distribución Lingüística & Carga de Especialistas (2 columnas) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mb-space-xl">
+<!-- Distribución por categoría lingüística -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Categorías lingüísticas</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Volumen de léxico clasificado en corpus léxico</p>
+</div>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface font-medium">6 Categorías</span>
+</div>
+<div class="space-y-3.5">
+<!-- Cat 1 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-on-surface font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">waving_hand</span> Saludos y fórmulas de cortesía
+            </span>
+<span class="text-on-surface-variant font-mono">412 (29%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 29%"></div>
+</div>
+</div>
+<!-- Cat 2 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-on-surface font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">eco</span> Naturaleza, flora y fauna
+            </span>
+<span class="text-on-surface-variant font-mono">358 (25%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 25%"></div>
+</div>
+</div>
+<!-- Cat 3 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-on-surface font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary-container">diversity_1</span> Familia y parentesco
+            </span>
+<span class="text-on-surface-variant font-mono">245 (17%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 17%"></div>
+</div>
+</div>
+<!-- Cat 4 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-on-surface font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">chat</span> Expresiones cotidianas y hogar
+            </span>
+<span class="text-on-surface-variant font-mono">210 (15%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<!-- Cat 5 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-on-surface font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">pin</span> Números y medidas tradicionales
+            </span>
+<span class="text-on-surface-variant font-mono">125 (9%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-outline rounded-full" style="width: 9%"></div>
+</div>
+</div>
+<!-- Cat 6 -->
+<div>
+<div class="flex justify-between font-label-md text-label-md mb-1">
+<span class="text-on-surface font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">more_horiz</span> Otros campos semánticos
+            </span>
+<span class="text-on-surface-variant font-mono">70 (5%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-surface-container-highest rounded-full" style="width: 5%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Carga de trabajo de Especialistas Lingüísticos -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Carga de especialistas</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Registros asignados vs. resoluciones concluidas</p>
+</div>
+<span class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">6 Activos</span>
+</div>
+<div class="space-y-3.5">
+<!-- Especialista 1 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low/60 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold">MA</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Mtra. Arcos (Zongolica)</span>
+<span class="font-label-sm text-label-sm text-secondary block font-normal">Líder técnico</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-mono font-semibold">284 / 310 <span class="text-on-surface-variant font-normal">(91%)</span></span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 91%"></div>
+</div>
+</div>
+<!-- Especialista 2 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low/60 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-label-sm font-bold">JT</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Lic. Juan Tlacotl (Huasteca)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block font-normal">Fonetista</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-mono font-semibold">192 / 220 <span class="text-on-surface-variant font-normal">(87%)</span></span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 87%"></div>
+</div>
+</div>
+<!-- Especialista 3 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low/60 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-sm text-label-sm font-bold">CH</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Dra. Claudia Hernández</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block font-normal">Revisora morfológica</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-mono font-semibold">240 / 260 <span class="text-on-surface-variant font-normal">(92%)</span></span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 92%"></div>
+</div>
+</div>
+<!-- Especialista 4 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low/60 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-label-sm text-label-sm font-bold">EM</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Prof. Esteban Morales</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block font-normal">Validación comunitaria</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-mono font-semibold">140 / 200 <span class="text-tertiary font-semibold">(70%)</span></span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim rounded-full" style="width: 70%"></div>
+</div>
+</div>
+<!-- Especialistas 5 y 6 compactos -->
+<div class="flex items-center justify-between px-3 py-1.5 bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">
+<span>+2 especialistas adicionales (G. Xochicale, R. Bautista)</span>
+<span class="text-primary font-semibold">96 y 88 registros completados</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sección Inferior: 2 Columnas (Actividad operativa reciente + Alertas) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Columna Izquierda: Tabla Compacta de Actividad Reciente (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">history</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Actividad operativa reciente</h2>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-1 font-semibold" href="#">
+            Ver registro completo <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2.5 px-3 rounded-l">Timestamp</th>
+<th class="py-2.5 px-3">Actor</th>
+<th class="py-2.5 px-3">Acción</th>
+<th class="py-2.5 px-3">Entidad / Glosa</th>
+<th class="py-2.5 px-3 rounded-r text-right">Estado</th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<!-- Fila 1 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-2.5 px-3 font-mono text-on-surface-variant text-[11px]">10:42:15</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-on-surface font-medium">Mtra. Arcos</span>
+</td>
+<td class="py-2.5 px-3 text-on-surface">Validación de fonética</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-primary font-semibold">Tlazohcamati</span>
+<span class="text-[11px] text-on-surface-variant block font-mono">ID: #REC-4891</span>
+</td>
+<td class="py-2.5 px-3 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Aprobado
+                  </span>
+</td>
+</tr>
+<!-- Fila 2 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-2.5 px-3 font-mono text-on-surface-variant text-[11px]">10:38:02</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-on-surface font-medium">Lic. J. Tlacotl</span>
+</td>
+<td class="py-2.5 px-3 text-on-surface">Solicitud de corrección</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-primary font-semibold">Cualli yohualtzi</span>
+<span class="text-[11px] text-on-surface-variant block font-mono">ID: #REC-4889</span>
+</td>
+<td class="py-2.5 px-3 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+                    Re-grabación
+                  </span>
+</td>
+</tr>
+<!-- Fila 3 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-2.5 px-3 font-mono text-on-surface-variant text-[11px]">10:21:44</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-on-surface font-medium">Servidor Sync</span>
+</td>
+<td class="py-2.5 px-3 text-on-surface">Ingreso por lote móvil</td>
+<td class="py-2.5 px-3">
+<span class="text-on-surface font-medium">Lote Zongolica Sur #14</span>
+<span class="text-[11px] text-on-surface-variant block">18 audios .wav</span>
+</td>
+<td class="py-2.5 px-3 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-low text-primary font-label-sm text-label-sm font-semibold">
+                    Recibido
+                  </span>
+</td>
+</tr>
+<!-- Fila 4 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-2.5 px-3 font-mono text-on-surface-variant text-[11px]">09:55:18</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-on-surface font-medium">Dra. Claudia H.</span>
+</td>
+<td class="py-2.5 px-3 text-on-surface">Rechazo por ruido de fondo</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-primary font-semibold">Xochitl</span>
+<span class="text-[11px] text-on-surface-variant block font-mono">ID: #REC-4874</span>
+</td>
+<td class="py-2.5 px-3 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+                    Rechazado
+                  </span>
+</td>
+</tr>
+<!-- Fila 5 -->
+<tr class="hover:bg-surface-container-low/40 transition-colors">
+<td class="py-2.5 px-3 font-mono text-on-surface-variant text-[11px]">09:30:10</td>
+<td class="py-2.5 px-3">
+<span class="font-label-md text-label-md text-on-surface font-medium">Admin General</span>
+</td>
+<td class="py-2.5 px-3 text-on-surface">Cierre de lote externo</td>
+<td class="py-2.5 px-3">
+<span class="text-on-surface font-medium">Dataset_INPI_2023_v2</span>
+<span class="text-[11px] text-on-surface-variant block">320 términos procesados</span>
+</td>
+<td class="py-2.5 px-3 text-right">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+                    Completado
+                  </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t-0 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Mostrando 5 de 1,842 eventos registrados hoy</span>
+<span class="text-secondary font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Auditoría inmutable activa
+        </span>
+</div>
+</div>
+<!-- Columna Derecha: Alertas Operativas Críticas y Advertencias (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-container text-[22px]">warning</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Alertas operativas</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">2 Activas</span>
+</div>
+<div class="space-y-space-md">
+<!-- Alerta 1: Caracteres especiales en dataset importado -->
+<div class="bg-tertiary-fixed/30 rounded-xl p-3.5 flex flex-col gap-2">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0 mt-0.5">report_problem</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg text-tertiary font-bold">Lote #04 con caracteres anómalos</h3>
+<span class="font-mono text-[11px] text-tertiary-container">Hace 45 min</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-snug">
+                  Se detectaron 14 registros con caracteres Unicode no normalizados en glosas IPA del archivo <span class="font-mono font-medium text-on-surface">import_huasteca_04.csv</span>.
+                </p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-2 pt-1">
+<button class="px-2.5 py-1 rounded text-primary font-label-sm text-label-sm hover:bg-surface-container-low transition-colors">
+                Omitir
+              </button>
+<button class="px-3 py-1 rounded bg-tertiary text-on-tertiary font-label-sm text-label-sm font-semibold hover:bg-tertiary-container transition-all">
+                Abrir sanitizador
+              </button>
+</div>
+</div>
+<!-- Alerta 2: Tiempo de respuesta en cola de validación -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex flex-col gap-2">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-error text-[20px] shrink-0 mt-0.5">schedule</span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold">Latencia en cola de validación</h3>
+<span class="font-mono text-[11px] text-error">Crítico</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-snug">
+                  Tiempo de espera promedio excedió 72 horas para la variante <span class="font-semibold text-on-surface">Náhuatl central</span> (184 registros en espera).
+                </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sugerencia: Reasignar lote</span>
+<button class="px-3 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold hover:bg-primary-container transition-all">
+                Equilibrar carga
+              </button>
+</div>
+</div>
+<!-- Nota de salud de infraestructura -->
+<div class="p-3 rounded-lg bg-surface-container-low/70 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified_user</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Integridad de audio AWS S3</span>
+</div>
+<span class="font-mono text-label-sm text-label-sm text-secondary font-bold">100% SHA-256</span>
+</div>
+</div>
+</div>
+<div class="pt-3">
+<a class="w-full py-2 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md text-center block" href="#">
+          Ver historial de incidencias (30 días)
+        </a>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

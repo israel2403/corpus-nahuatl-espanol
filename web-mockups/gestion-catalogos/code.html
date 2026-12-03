@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed-variant":"#1a512f","error":"#ba1a1a","inverse-surface":"#27313f","surface-dim":"#d0dbed","on-secondary-fixed":"#00210d","surface-container-highest":"#d9e3f6","on-tertiary-fixed":"#2f1500","on-secondary-container":"#3f6e4c","inverse-on-surface":"#eaf1ff","surface-tint":"#336946","outline-variant":"#c0c9bf","on-surface-variant":"#414941","tertiary-container":"#7b4100","on-tertiary-container":"#ffb272","surface-container-low":"#eff4ff","on-tertiary":"#ffffff","tertiary-fixed-dim":"#ffb77d","on-background":"#121c2a","secondary-fixed":"#bbefc4","secondary-container":"#bbefc4","on-primary":"#ffffff","primary-fixed-dim":"#9ad4a8","surface-container":"#e6eeff","outline":"#717971","primary":"#064223","on-secondary-fixed-variant":"#215031","on-primary-container":"#96cfa4","on-surface":"#121c2a","tertiary-fixed":"#ffdcc3","primary-container":"#245a38","surface":"#f8f9ff","on-error":"#ffffff","surface-bright":"#f8f9ff","secondary-fixed-dim":"#a0d3aa","surface-container-high":"#dee9fc","on-error-container":"#93000a","secondary":"#396847","on-primary-fixed":"#00210e","error-container":"#ffdad6","on-secondary":"#ffffff","inverse-primary":"#9ad4a8","primary-fixed":"#b6f0c3","background":"#f8f9ff","tertiary":"#5a2e00","on-tertiary-fixed-variant":"#6e3900","surface-variant":"#d9e3f6","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-xs":"0.25rem","margin":"1.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["17px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}]}}}};</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex flex-col min-w-0 leading-tight"><span class="font-label-lg text-label-lg text-primary truncate tracking-tight">Corpus Náhuatl–Español</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase tracking-wider">Panel de Administración</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs rounded bg-surface-container-low flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Servidor de Campo Activo</span></div></div><nav class="flex-1 px-space-sm space-y-1 overflow-y-auto pt-space-xs pb-space-md" data-active-classes="bg-primary text-on-primary font-label-md"><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="resumen" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">dashboard</span><span class="font-label-md text-label-md">Resumen</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="usuarios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">group</span><span class="font-label-md text-label-md">Usuarios</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">142</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="especialistas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">verified_user</span><span class="font-label-md text-label-md">Especialistas</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-secondary-fixed text-on-secondary-fixed">28</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="registros-del-corpus" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">menu_book</span><span class="font-label-md text-label-md">Registros del corpus</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">12.4k</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="validaciones" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">fact_check</span><span class="font-label-md text-label-md">Validaciones</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">84</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="catalogos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">auto_stories</span><span class="font-label-md text-label-md">Catálogos</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="importaciones-de-datos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">cloud_sync</span><span class="font-label-md text-label-md">Importaciones de datos</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-error-container text-on-error-container">1</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="actividad-y-auditoria" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">history</span><span class="font-label-md text-label-md">Actividad y auditoría</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="configuracion" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">settings</span><span class="font-label-md text-label-md">Configuración</span></div></a></nav></div><div class="p-space-sm m-space-sm bg-surface-container-low rounded"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">database</span><span class="font-label-sm text-label-sm text-on-surface-variant">Corpus v2.4</span></div><span class="font-label-sm text-label-sm text-secondary font-semibold">Sincronizado</span></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-gutter shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain md:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Plataforma</span><span class="material-symbols-outlined text-[16px]">chevron_right</span><span class="text-on-surface font-semibold">Administración</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-72"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span><input class="w-full h-9 pl-9 pr-4 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Buscar términos, glosas, variantes..." type="text"/></div><button aria-label="Alertas operativas" class="relative w-9 h-9 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs py-1"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Admin General</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Dr. Arcos</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background px-gutter min-h-screen"><div class="flex flex-col w-full pb-16">
+<!-- Top Context Header & Metrics -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg mb-space-lg">
+<div class="space-y-1">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Estructuración Lingüística</span>
+<span class="text-[12px] opacity-40">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Taxonomías v2.4</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Gestión de Catálogos del Corpus</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Mantenimiento del vocabulario controlado, taxonomías primarias y etiquetas de enriquecimiento contextual para los registros fonéticos y léxicos.
+      </p>
+</div>
+<!-- Quick Stats Cards -->
+<div class="flex items-center gap-space-sm">
+<div class="bg-surface-container-lowest px-space-md py-space-sm rounded-xl shadow-sm flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">tag</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm text-on-surface leading-none">54</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Etiquetas vivas</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest px-space-md py-space-sm rounded-xl shadow-sm flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">account_tree</span>
+</div>
+<div>
+<span class="block font-headline-sm text-headline-sm text-on-surface leading-none">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Categorías raíz</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Catalog Main Tabs Navigation -->
+<div class="bg-surface-container-lowest rounded-xl p-1.5 shadow-sm mb-space-lg flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1">
+<button class="px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+<span class="font-label-md text-label-md">Categorías primarias</span>
+<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-surface-container text-on-surface">12</span>
+</button>
+<!-- Active Tab -->
+<button class="px-space-md py-2.5 rounded-lg bg-primary text-on-primary shadow-sm flex items-center gap-2 transition-all">
+<span class="material-symbols-outlined text-[18px]">sell</span>
+<span class="font-label-md text-label-md font-semibold">Vocabulario de etiquetas</span>
+<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-on-primary-fixed-variant text-on-primary">54</span>
+</button>
+<button class="px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">translate</span>
+<span class="font-label-md text-label-md">Variantes lingüísticas</span>
+<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-surface-container text-on-surface">4</span>
+</button>
+</div>
+<!-- Quick Audit Link -->
+<div class="pr-space-sm hidden md:flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified</span>
+<span class="font-label-sm text-label-sm">Control canónico activo</span>
+</div>
+</div>
+<!-- Active Workspace Layout: Grid with Table and Lateral Fusion Drawer/Card -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left / Center Main Area: Toolbar + Labels Table -->
+<div class="xl:col-span-8 flex flex-col gap-space-md">
+<!-- Toolbar Filter & Actions -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-sm">
+<!-- Search and Filter inputs -->
+<div class="flex flex-1 flex-col sm:flex-row items-center gap-space-sm">
+<div class="relative w-full sm:w-72">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary transition-all" placeholder="Filtrar por nombre o criterio semántico..." type="text"/>
+</div>
+<div class="relative w-full sm:w-44">
+<select class="w-full h-10 pl-3 pr-8 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface appearance-none focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer">
+<option value="todas">Estado: Todas (54)</option>
+<option selected="" value="activas">Estado: Activas (51)</option>
+<option value="desuso">Estado: En desuso (3)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Action CTAs -->
+<div class="flex items-center gap-space-sm self-end md:self-auto">
+<button class="h-10 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-all flex items-center gap-2 font-label-md text-label-md" onclick="document.getElementById('fusion-panel').classList.remove('hidden')" title="Herramienta de consolidación léxica">
+<span class="material-symbols-outlined text-[18px] text-tertiary">call_merge</span>
+<span>Fusionar etiquetas duplicadas</span>
+</button>
+<button class="h-10 px-space-md rounded-lg bg-primary hover:bg-primary-container text-on-primary transition-all flex items-center gap-2 font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Nueva etiqueta</span>
+</button>
+</div>
+</div>
+<!-- Semantic Labels Master Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm tracking-wider uppercase">
+<th class="py-3 px-space-md">Etiqueta canónica</th>
+<th class="py-3 px-space-md">Criterio semántico de uso</th>
+<th class="py-3 px-space-md text-center">Registros vinculados</th>
+<th class="py-3 px-space-md">Especialista / Alta</th>
+<th class="py-3 px-space-md text-center">Estado</th>
+<th class="py-3 px-space-md text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface font-body-sm text-body-sm">
+<!-- Row 1: Flora Sierra -->
+<tr class="hover:bg-surface-container-low/70 transition-colors group">
+<td class="py-3.5 px-space-md align-top">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-semibold tracking-tight text-[13px] font-mono">
+                      #flora-sierra
+                    </span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1 block">Catálogo Botánico Regional</span>
+</td>
+<td class="py-3.5 px-space-md align-top max-w-xs">
+<p class="line-clamp-2 text-on-surface">
+                    Especies vegetales medicinales, comestibles y maderables endémicas de la Sierra de Zongolica y sotavento.
+                  </p>
+<span class="font-label-sm text-label-sm text-secondary font-medium mt-1 inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">psychology</span>
+                    Validado por etnobotánica
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<div class="inline-flex flex-col items-center">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-semibold text-[12px]">
+                      142 registros
+                    </span>
+<span class="text-[11px] text-on-surface-variant mt-0.5">89 audios asociados</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-medium text-on-surface">Dra. Xóchitl Morales</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">14 Ene 2024</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Activa
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Editar descripción">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Ver registros asociados">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-error hover:bg-error-container hover:text-on-error-container transition-all" title="Desactivar etiqueta">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Saludos Formales -->
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low transition-colors group">
+<td class="py-3.5 px-space-md align-top">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-semibold tracking-tight text-[13px] font-mono">
+                      #saludos-formales
+                    </span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1 block">Pragmática y Cortesía</span>
+</td>
+<td class="py-3.5 px-space-md align-top max-w-xs">
+<p class="line-clamp-2 text-on-surface">
+                    Fórmulas de salutación reverencial empleadas con autoridades comunales, mayordomos y ancianos de linaje.
+                  </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1 block italic text-[11px]">Incluye morfemas reverenciales -tzin</span>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<div class="inline-flex flex-col items-center">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-semibold text-[12px]">
+                      98 registros
+                    </span>
+<span class="text-[11px] text-on-surface-variant mt-0.5">98 audios asociados</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-medium text-on-surface">Mtro. E. Cuamatzi</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">02 Feb 2024</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Activa
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Editar descripción">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Ver registros asociados">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-error hover:bg-error-container hover:text-on-error-container transition-all" title="Desactivar etiqueta">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Verbos Movimiento -->
+<tr class="hover:bg-surface-container-low/70 transition-colors group">
+<td class="py-3.5 px-space-md align-top">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-semibold tracking-tight text-[13px] font-mono">
+                      #verbos-movimiento
+                    </span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1 block">Gramática Estructural</span>
+</td>
+<td class="py-3.5 px-space-md align-top max-w-xs">
+<p class="line-clamp-2 text-on-surface">
+                    Raíces verbales que denotan desplazamiento físico, dirección deictica y movimiento corporal orientado.
+                  </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1 block text-[11px]">Sufijos andativos / venitivos</span>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<div class="inline-flex flex-col items-center">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-semibold text-[12px]">
+                      230 registros
+                    </span>
+<span class="text-[11px] text-on-surface-variant mt-0.5">184 audios asociados</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-medium text-on-surface">Dr. Arcos (Admin)</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">20 Nov 2023</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Activa
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Editar descripción">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Ver registros asociados">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-error hover:bg-error-container hover:text-on-error-container transition-all" title="Desactivar etiqueta">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Rituales Agrícolas -->
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low transition-colors group">
+<td class="py-3.5 px-space-md align-top">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-semibold tracking-tight text-[13px] font-mono">
+                      #rituales-agricolas
+                    </span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1 block">Ciclo Agrícola Comunitario</span>
+</td>
+<td class="py-3.5 px-space-md align-top max-w-xs">
+<p class="line-clamp-2 text-on-surface">
+                    Oraciones y plegarias propiciatorias para petición de lluvia (Atlatlacualtiliztli) y bendición del grano de maíz tierno.
+                  </p>
+<span class="font-label-sm text-label-sm text-secondary font-medium mt-1 inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">nature</span>
+                    Valor etnográfico patrimonial
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<div class="inline-flex flex-col items-center">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-semibold text-[12px]">
+                      64 registros
+                    </span>
+<span class="text-[11px] text-on-surface-variant mt-0.5">52 audios asociados</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-medium text-on-surface">Lic. Lucía Tepole</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">11 Mar 2024</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Activa
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Editar descripción">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Ver registros asociados">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-error hover:bg-error-container hover:text-on-error-container transition-all" title="Desactivar etiqueta">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Toponimia Zongolica -->
+<tr class="hover:bg-surface-container-low/70 transition-colors group">
+<td class="py-3.5 px-space-md align-top">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-semibold tracking-tight text-[13px] font-mono">
+                      #toponimia-zongolica
+                    </span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1 block">Geografía y Nombres de Lugar</span>
+</td>
+<td class="py-3.5 px-space-md align-top max-w-xs">
+<p class="line-clamp-2 text-on-surface">
+                    Nombres vernáculos de parajes montañosos, manantiales, cuevas ceremoniales y divisiones ejidales en la sierra.
+                  </p>
+<span class="font-label-sm text-label-sm text-tertiary-container font-medium mt-1 inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">pin_drop</span>
+                    Coordenadas en fichas
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<div class="inline-flex flex-col items-center">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-semibold text-[12px]">
+                      115 registros
+                    </span>
+<span class="text-[11px] text-on-surface-variant mt-0.5">60 audios asociados</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-medium text-on-surface">Dr. Arcos (Admin)</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">08 Ene 2024</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md align-top text-center">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Activa
+                  </span>
+</td>
+<td class="py-3.5 px-space-md align-top text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Editar descripción">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" title="Ver registros asociados">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-error hover:bg-error-container hover:text-on-error-container transition-all" title="Desactivar etiqueta">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Pagination metadata -->
+<div class="p-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant">
+<span class="font-body-sm text-body-sm">Mostrando 5 de 54 etiquetas activas en catálogo central</span>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<span class="px-3 py-1 font-label-sm text-label-sm bg-primary text-on-primary rounded-lg font-semibold">1</span>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high">3</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface-variant flex items-center justify-center hover:bg-surface-container-high">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Sidebar / Secondary Module: Fusion of Duplicate Labels -->
+<div class="xl:col-span-4 flex flex-col gap-space-md" id="fusion-panel">
+<!-- Interactive Merge Tool Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col">
+<div class="flex items-start justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">merge_type</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Fusión de etiquetas</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Normalización de redundancias</span>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded-md hover:bg-surface-container" onclick="document.getElementById('fusion-panel').classList.add('hidden')" title="Ocultar panel">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Warning Callout -->
+<div class="p-space-md rounded-xl bg-surface-container-low mb-space-md space-y-2">
+<div class="flex items-center gap-2 text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+<span class="font-label-md text-label-md font-semibold">Reetiquetado masivo</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Esta acción transferirá la asociación de todos los registros de la etiqueta secundaria hacia la canónica. Esta operación es <strong class="text-on-surface font-semibold">reversible</strong> y quedará registrada en la bitácora de auditoría lingüística.
+          </p>
+</div>
+<!-- Merge Form Selector -->
+<div class="space-y-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">
+              1. Etiqueta de origen (Se absorberá o desactivará)
+            </label>
+<div class="relative">
+<select class="w-full h-11 pl-3 pr-8 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option value="plantas-sierra">#plantas-sierra (18 registros redundantes)</option>
+<option value="saludos">#saludos (7 registros redundantes)</option>
+<option value="toponimos">#toponimos (22 registros sin clasificar)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="flex justify-center -my-1">
+<div class="w-7 h-7 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">
+              2. Etiqueta canónica de destino (Se conserva)
+            </label>
+<div class="relative">
+<select class="w-full h-11 pl-3 pr-8 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option selected="" value="flora-sierra">#flora-sierra (142 registros actuales)</option>
+<option value="saludos-formales">#saludos-formales (98 registros actuales)</option>
+<option value="toponimia-zongolica">#toponimia-zongolica (115 registros actuales)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Impact Preview Box -->
+<div class="p-space-sm rounded-lg bg-surface-container-high flex items-center justify-between text-on-surface font-label-sm text-label-sm">
+<span>Registros tras la fusión:</span>
+<span class="font-semibold text-primary">160 registros consolidados</span>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">
+              Motivo metodológico para bitácora
+            </label>
+<textarea class="w-full p-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-primary resize-none placeholder:text-on-surface-variant" placeholder="Indica la justificación léxica o de simplificación..." rows="2">Unificación de términos vernáculos hacia nomenclatura botánica unificada según acta de validación #09.</textarea>
+</div>
+<!-- Confirm button -->
+<button class="w-full h-11 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-all shadow-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Confirmar fusión y actualizar corpus</span>
+</button>
+</div>
+</div>
+<!-- Field Researcher Activity Snapshot -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Últimas acciones en etiquetas</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">history</span>
+</div>
+<div class="space-y-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-[12px] flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary mt-0.5">check_circle</span>
+<div>
+<p class="text-on-surface font-medium">Fusión completada: #plantas-sierra → #flora-sierra</p>
+<span>Por Lic. Lucía Tepole • Hace 2 horas</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-[12px] flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5">add</span>
+<div>
+<p class="text-on-surface font-medium">Nueva etiqueta agregada: #rituales-agricolas</p>
+<span>Por Mtro. E. Cuamatzi • Ayer</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Linguistic Variants Overview -->
+<div class="mt-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-md">
+<div>
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>Distribución Dialectal del Sistema</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Resumen de Variantes Lingüísticas</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+        Ejes dialectales activos para parametrización fonológica, inventario de alófonos y transcripción morfofonémica.
+      </p>
+</div>
+<!-- 4 Cards Grid for Linguistic Variants -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Variant 1: Foco Principal Sierra Zongolica -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-fixed/30 rounded-bl-full pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-[11px] font-semibold">
+              Foco principal
+            </span>
+<span class="font-label-sm text-label-sm font-mono text-on-surface-variant">ISO 639-3: nzl</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">
+            Náhuatl de la Sierra de Zongolica
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            Variedad nuclear del proyecto con registros fonéticos georreferenciados en Veracruz centro-sur.
+          </p>
+</div>
+<div class="space-y-space-xs pt-space-sm bg-surface-container-low/50 rounded-lg p-2.5">
+<div class="flex justify-between text-[12px]">
+<span class="text-on-surface-variant">Volumen en corpus:</span>
+<span class="font-semibold text-primary">8,420 registros (68%)</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 68%;"></div>
+</div>
+<span class="text-[11px] text-secondary font-medium block pt-1">32 hablantes nativos activos</span>
+</div>
+</div>
+<!-- Variant 2: Náhuatl del Centro -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-[11px] font-semibold">
+              Dialecto de contraste
+            </span>
+<span class="font-label-sm text-label-sm font-mono text-on-surface-variant">ISO 639-3: nhn</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">
+            Náhuatl del Centro
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            Puebla-Tlaxcala y cuenca central. Incluye variantes clásicas con presencia de consonantes geminadas.
+          </p>
+</div>
+<div class="space-y-space-xs pt-space-sm bg-surface-container-low/50 rounded-lg p-2.5">
+<div class="flex justify-between text-[12px]">
+<span class="text-on-surface-variant">Volumen en corpus:</span>
+<span class="font-semibold text-on-surface">2,150 registros (17%)</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 17%;"></div>
+</div>
+<span class="text-[11px] text-on-surface-variant font-medium block pt-1">9 hablantes en validación</span>
+</div>
+</div>
+<!-- Variant 3: Náhuatl de la Huasteca -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-[11px] font-semibold">
+              Variante norteña
+            </span>
+<span class="font-label-sm text-label-sm font-mono text-on-surface-variant">ISO 639-3: nhe</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">
+            Náhuatl de la Huasteca
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            Hidalgo y norte veracruzano. Caracterizado por retención fonológica de la oclusiva glotal y léxico agrícola específico.
+          </p>
+</div>
+<div class="space-y-space-xs pt-space-sm bg-surface-container-low/50 rounded-lg p-2.5">
+<div class="flex justify-between text-[12px]">
+<span class="text-on-surface-variant">Volumen en corpus:</span>
+<span class="font-semibold text-on-surface">1,410 registros (11%)</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed-dim h-full rounded-full" style="width: 11%;"></div>
+</div>
+<span class="text-[11px] text-on-surface-variant font-medium block pt-1">6 colaboradores de campo</span>
+</div>
+</div>
+<!-- Variant 4: Variante no especificada -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[11px] font-semibold">
+              Pendiente de atribución
+            </span>
+<span class="font-label-sm text-label-sm font-mono text-on-surface-variant">Sin código ISO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">
+            Variante no especificada
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            Material importado histórico y cuadernos de campo de los años 1970–1990 pendientes de peritaje dialectológico.
+          </p>
+</div>
+<div class="space-y-space-xs pt-space-sm bg-surface-container-low/50 rounded-lg p-2.5">
+<div class="flex justify-between text-[12px]">
+<span class="text-on-surface-variant">Volumen en corpus:</span>
+<span class="font-semibold text-tertiary-container">420 registros (4%)</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full" style="width: 4%;"></div>
+</div>
+<span class="text-[11px] text-tertiary-container font-medium block pt-1">Requiere triage de audio</span>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

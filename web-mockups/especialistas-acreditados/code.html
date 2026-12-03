@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed-variant":"#1a512f","error":"#ba1a1a","inverse-surface":"#27313f","surface-dim":"#d0dbed","on-secondary-fixed":"#00210d","surface-container-highest":"#d9e3f6","on-tertiary-fixed":"#2f1500","on-secondary-container":"#3f6e4c","inverse-on-surface":"#eaf1ff","surface-tint":"#336946","outline-variant":"#c0c9bf","on-surface-variant":"#414941","tertiary-container":"#7b4100","on-tertiary-container":"#ffb272","surface-container-low":"#eff4ff","on-tertiary":"#ffffff","tertiary-fixed-dim":"#ffb77d","on-background":"#121c2a","secondary-fixed":"#bbefc4","secondary-container":"#bbefc4","on-primary":"#ffffff","primary-fixed-dim":"#9ad4a8","surface-container":"#e6eeff","outline":"#717971","primary":"#064223","on-secondary-fixed-variant":"#215031","on-primary-container":"#96cfa4","on-surface":"#121c2a","tertiary-fixed":"#ffdcc3","primary-container":"#245a38","surface":"#f8f9ff","on-error":"#ffffff","surface-bright":"#f8f9ff","secondary-fixed-dim":"#a0d3aa","surface-container-high":"#dee9fc","on-error-container":"#93000a","secondary":"#396847","on-primary-fixed":"#00210e","error-container":"#ffdad6","on-secondary":"#ffffff","inverse-primary":"#9ad4a8","primary-fixed":"#b6f0c3","background":"#f8f9ff","tertiary":"#5a2e00","on-tertiary-fixed-variant":"#6e3900","surface-variant":"#d9e3f6","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-xs":"0.25rem","margin":"1.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["17px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}]}}}};</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex flex-col min-w-0 leading-tight"><span class="font-label-lg text-label-lg text-primary truncate tracking-tight">Corpus Náhuatl–Español</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase tracking-wider">Panel de Administración</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs rounded bg-surface-container-low flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Servidor de Campo Activo</span></div></div><nav class="flex-1 px-space-sm space-y-1 overflow-y-auto pt-space-xs pb-space-md" data-active-classes="bg-primary text-on-primary font-label-md"><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="resumen" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">dashboard</span><span class="font-label-md text-label-md">Resumen</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="usuarios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">group</span><span class="font-label-md text-label-md">Usuarios</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">142</span></a><a aria-current="page" class="flex items-center justify-between px-space-sm py-2 rounded transition-all group bg-primary text-on-primary font-label-md" data-path="especialistas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">verified_user</span><span class="font-label-md text-label-md">Especialistas</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-secondary-fixed text-on-secondary-fixed">28</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="registros-del-corpus" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">menu_book</span><span class="font-label-md text-label-md">Registros del corpus</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">12.4k</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="validaciones" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">fact_check</span><span class="font-label-md text-label-md">Validaciones</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">84</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="catalogos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">auto_stories</span><span class="font-label-md text-label-md">Catálogos</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="importaciones-de-datos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">cloud_sync</span><span class="font-label-md text-label-md">Importaciones de datos</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-error-container text-on-error-container">1</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="actividad-y-auditoria" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">history</span><span class="font-label-md text-label-md">Actividad y auditoría</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="configuracion" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">settings</span><span class="font-label-md text-label-md">Configuración</span></div></a></nav></div><div class="p-space-sm m-space-sm bg-surface-container-low rounded"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">database</span><span class="font-label-sm text-label-sm text-on-surface-variant">Corpus v2.4</span></div><span class="font-label-sm text-label-sm text-secondary font-semibold">Sincronizado</span></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-gutter shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain md:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Plataforma</span><span class="material-symbols-outlined text-[16px]">chevron_right</span><span class="text-on-surface font-semibold">Administración</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-72"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span><input class="w-full h-9 pl-9 pr-4 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Buscar términos, glosas, variantes..." type="text"/></div><button aria-label="Alertas operativas" class="relative w-9 h-9 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs py-1"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Admin General</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Dr. Arcos</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background px-gutter min-h-screen"><div class="flex flex-col w-full relative">
+<!-- Top Stats & Controls Header (Sub-level of Admin Dashboard) -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider mb-1">
+<span>Gobernanza Lingüística</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right</span>
+<span class="text-secondary font-semibold">Consejo de Validadores</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Especialistas Acreditados</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Gestión de autoridades fonéticas, revisión paritaria de glosas y calibración dialéctica del Náhuatl.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low px-space-sm py-1.5 rounded-lg text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px] mr-1 text-secondary">verified_user</span>
+<span>28 Activos / 4 En Pausa</span>
+</div>
+<button class="flex items-center gap-2 bg-primary text-on-primary px-space-md py-2.5 rounded-xl font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-colors" id="open-invite-modal-btn">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>Acreditar Especialista</span>
+</button>
+</div>
+</div>
+<!-- Background Main Content: Specialized Grid & Audited Roster -->
+<div class="grid grid-cols-12 gap-gutter mb-space-xl">
+<!-- Quick Analytics Strip -->
+<div class="col-span-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Variantes Cubiertas</span>
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">11 / 14</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> Huasteca con mayor cuota
+          </span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[26px]">map</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tasa de Aprobación</span>
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">94.2%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Glosas y transcripciones</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">check_circle</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Pendientes de Veredicto</span>
+<span class="font-headline-lg text-headline-lg text-tertiary font-bold mt-1">84</span>
+<span class="font-body-sm text-body-sm text-tertiary-container flex items-center gap-1 mt-1 font-semibold">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 14 con vencimiento de 48h
+          </span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[26px]">hourglass_top</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Acuerdo Comunitario</span>
+<span class="font-headline-lg text-headline-lg text-secondary font-bold mt-1">INALI v3</span>
+<span class="font-body-sm text-body-sm text-secondary mt-1">Norma de escritura activa</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[26px]">menu_book</span>
+</div>
+</div>
+</div>
+<!-- Active Table View of Specialists -->
+<div class="col-span-12 bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="p-space-md flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-container-low/50">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface">Padrón de Especialistas Evaluadores</span>
+<span class="bg-surface-container px-2 py-0.5 rounded text-label-sm font-label-sm text-on-surface-variant">Ciclo 2024–B</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm flex items-center gap-1 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">filter_list</span> Filtrar variante
+          </button>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm flex items-center gap-1 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">file_download</span> Exportar padrón
+          </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<tr>
+<th class="py-3 px-space-md font-semibold">Especialista / Afiliación</th>
+<th class="py-3 px-space-md font-semibold">Variantes Dictaminadas</th>
+<th class="py-3 px-space-md font-semibold">Carga Asignada</th>
+<th class="py-3 px-space-md font-semibold">Dictámenes Realizados</th>
+<th class="py-3 px-space-md font-semibold">Estado Operativo</th>
+<th class="py-3 px-space-md font-semibold text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-body-md font-body-md">
+<!-- Row 1: Selected specialist (Drawer Target) -->
+<tr class="bg-surface-container-low/70 transition-colors cursor-pointer" onclick="toggleDrawer(true)">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of an indigenous linguistic scholar, Mexican woman with warm expression in an academic office, soft natural lighting, earthy green tones, ultra-realistic documentary portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxbd09VeM2f9ycczIbOw6mMt4beIvaHt6amiT1qBvamdA0luz0pKgJJbkN0mXG-JjRxw29IsDvN-lFU7dw8YYUeVMhaPROSC8YgvSy0bUGgYGa7AvtA1kGOukbZTDFpEeilxqVU4nMzqMET7UwQWsU2YiEEdI1VZ7VEYHVnjc5thDXoQnzyfbStHMzw5CEioeOe5ADI1PD8rziEToRY_rXIrKCuRbs0gNgG5-zerw"/>
+<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface flex items-center gap-1">
+<span>Mtra. Citlali Tlacuilo</span>
+<span class="material-symbols-outlined text-secondary text-[16px]" title="Validada por INALI">verified</span>
+</div>
+<span class="text-body-sm font-body-sm text-on-surface-variant">citlali.tlacuilo@cempohualli.edu.mx</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm">Zongolica (Veracruz)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">Huasteca</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="w-36">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface mb-1">
+<span>18 de 25</span>
+<span class="font-semibold text-secondary">72%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 72%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md font-label-md text-label-md text-on-surface">
+                1,420 validaciones
+              </td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Activo de campo
+                </span>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="Ver ficha técnica">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Senior Nahuatl dialectologist male professor, studio daylight, professional attire with handwoven indigenous lapel accent, calm dignified posture, high detail portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpogdMtD3wR6AB-KPRbxaA5TcwTMq7IfSgUuW6nf72p6pvOwM-op9LHRtmjl7I-4kcGRoybaSHclBTRIRfl7kBCSm0jXFibGVEYWkIvWpe_f-1HhFCb5Ho3kozN7JLJfPqjDdWeLcYjOKkSm3hjQeXfcDhpgrbmnBPYAgcr6usj4Qj3FmQmcYidpdtMXO1G1SJSCw_8ghxOMmt7Caw5kcVcQSAmPvnq0myE1s6ySs"/>
+<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface flex items-center gap-1">
+<span>Dr. Témoc Xicoténcatl</span>
+</div>
+<span class="text-body-sm font-body-sm text-on-surface-variant">txicotencatl@iil-unam.mx</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface text-label-sm font-label-sm">Náhuatl del Centro (Milpa Alta)</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="w-36">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface mb-1">
+<span>30 de 30</span>
+<span class="font-semibold text-tertiary">100%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md font-label-md text-label-md text-on-surface">
+                3,890 validaciones
+              </td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Carga Completa
+                </span>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold flex items-center justify-center font-label-lg text-label-lg">
+                      YG
+                    </div>
+<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-outline"></span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">
+                      Lic. Yatzil Galeana
+                    </div>
+<span class="text-body-sm font-body-sm text-on-surface-variant">yatzil.galeana@radiocomunitaria.org</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">Sierra Negra (Puebla)</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="w-36">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface mb-1">
+<span>4 de 15</span>
+<span class="font-semibold text-secondary">26%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 26%"></div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md font-label-md text-label-md text-on-surface">
+                412 validaciones
+              </td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant"></span> En trabajo de campo
+                </span>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- PERSISTENT / SLIDE-OVER DRAWER: Detalle de Especialista y Revocación de Rol -->
+<div class="fixed right-0 top-16 bottom-0 w-full max-w-md bg-surface-container-lowest z-40 shadow-xl flex flex-col transition-transform duration-300 translate-x-0" id="specialist-drawer">
+<!-- Drawer Header -->
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<span class="font-label-lg text-label-lg text-on-surface">Ficha de Especialista y Dictamen</span>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="toggleDrawer(false)">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Drawer Content Scrollable Area -->
+<div class="flex-1 overflow-y-auto p-space-md space-y-space-md">
+<!-- Profile Snapshot Header -->
+<div class="flex items-start gap-space-md pb-space-sm">
+<img class="w-16 h-16 rounded-xl object-cover shadow-sm" data-alt="Portrait of an indigenous linguistic scholar, Mexican woman with warm expression in an academic office, soft natural lighting, earthy green tones, ultra-realistic documentary portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQDKEsFiMwJ8Ah9WgfD4cQ9URsTsp3t3APoq5fdWUguSwmnhpV9r81lmFNJiPJuai7GVZ4TDcO4ntIdVl18BNnb5cb8_eG0C-5jPDMTq9177MiZwUbWVun18C66xv1pUudCF4WSr7PXET2SnAlIIUATRH1Ko4BIwttUUkjbiN-JNDM5EYX0OJKcCsJ-9o5kZPHKeMxyXFCUxOhcSJKlO7o-BiQPWMLR3EHGHE4B0E"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Mtra. Citlali Tlacuilo</h3>
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">citlali.tlacuilo@cempohualli.edu.mx</p>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">Especialista Sénior</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">ID: ESP-8924</span>
+</div>
+</div>
+</div>
+<!-- Credential & Community Alignment Details -->
+<div class="bg-surface-container-low rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Institución Académica</span>
+<span class="text-on-surface font-semibold">Univ. Veracruzana Intercultural</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Hablante Nativa</span>
+<span class="text-secondary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">record_voice_over</span> L1 Zongolica
+          </span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Acreditación INALI</span>
+<span class="text-on-surface font-semibold">Folio DGLI-2021-998</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Fecha de Alta en Corpus</span>
+<span class="text-on-surface font-semibold">14 Feb 2023</span>
+</div>
+</div>
+<!-- Jurisdicción Dialéctica Asignada -->
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Jurisdicción de Dictamen</span>
+<span class="text-label-sm font-label-sm text-primary font-semibold">2 Regiones</span>
+</div>
+<div class="space-y-2">
+<div class="p-3 bg-surface-container rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-medium">Náhuatl de Zongolica (Veracruz)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Variante Oriental / Huasteco-Totonaco contacto</p>
+</div>
+</div>
+<span class="text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded font-semibold">Prioritaria</span>
+</div>
+<div class="p-3 bg-surface-container rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="w-2.5 h-2.5 rounded-full bg-surface-tint"></span>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-medium">Náhuatl de la Huasteca</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Subvariante Hidalgo - San Luis Potosí</p>
+</div>
+</div>
+<span class="text-label-sm font-label-sm bg-surface-container-high text-on-surface px-2 py-0.5 rounded">Secundaria</span>
+</div>
+</div>
+</div>
+<!-- Métricas de Desempeño y Calibración -->
+<div class="p-space-md bg-surface rounded-xl space-y-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Métricas Operativas</span>
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Carga de dictamen simultáneo</span>
+<span class="text-on-surface font-semibold">18 / 25 cupos</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 72%"></div>
+</div>
+</div>
+<div class="pt-2 grid grid-cols-2 gap-space-sm text-center">
+<div class="p-2.5 rounded bg-surface-container-low">
+<span class="block font-headline-sm text-headline-sm text-on-surface font-bold">1.2 días</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tiempo prom. respuesta</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container-low">
+<span class="block font-headline-sm text-headline-sm text-secondary font-bold">99.1%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Consistencia fonética</span>
+</div>
+</div>
+</div>
+<!-- Revocation / Deprecation Section -->
+<div class="p-space-md bg-error-container/40 rounded-xl space-y-space-sm">
+<div class="flex items-center gap-2 text-on-error-container">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span class="font-label-md text-label-md font-semibold">Revocación de Rol de Especialista</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Al revocar este rol, el usuario mantendrá su acceso de colaborador estándar pero perderá de inmediato la potestad de avalar fonemas, emitir dictámenes definitivos de glosas y reasignar tareas dialécticas.
+        </p>
+<div class="pt-1">
+<button class="w-full py-2.5 px-space-md rounded-lg bg-surface-container-lowest text-error font-label-md text-label-md hover:bg-error hover:text-on-error transition-colors flex items-center justify-center gap-2 shadow-sm" onclick="confirmRevocation()">
+<span class="material-symbols-outlined text-[18px]">person_remove</span>
+<span>Revocar acreditación y reasignar tareas</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Drawer Footer Actions -->
+<div class="p-space-md bg-surface-container-lowest shadow-[0_-2px_8px_rgba(0,0,0,0.03)] flex items-center gap-space-sm">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">lock_reset</span>
+<span>Regenerar PIN Firma</span>
+</button>
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">assignment_add</span>
+<span>Asignar Corpus</span>
+</button>
+</div>
+</div>
+<!-- FLOATING HIGH-IMPACT MODAL OVERLAY: Invitar / Habilitar especialista lingüístico -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-space-md bg-on-background/60 backdrop-blur-sm transition-all duration-200" id="invite-modal">
+<!-- Modal Window Container -->
+<div class="w-full max-w-2xl bg-surface-container-lowest rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[921px] animate-in fade-in zoom-in-95 duration-150">
+<!-- Modal Header -->
+<div class="px-space-xl py-space-md bg-surface-container-low flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Invitar / Habilitar especialista lingüístico</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 ml-10">Otorgamiento de privilegios de validación pericial y dictaminación del corpus.</p>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="toggleModal(false)">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body (Form & Information) -->
+<div class="p-space-xl overflow-y-auto space-y-space-md">
+<!-- Field: Full Name -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="fullName">Nombre completo</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">person</span>
+<input class="w-full h-11 pl-10 pr-4 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary placeholder:text-on-surface-variant" id="fullName" placeholder="Ej. Dr. Net zahualcóyotl Pérez" type="text" value="Mtra. Citlali Tlacuilo"/>
+</div>
+</div>
+<!-- Field: Institutional Email -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="instEmail">Correo electrónico institucional</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">mail</span>
+<input class="w-full h-11 pl-10 pr-4 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary placeholder:text-on-surface-variant" id="instEmail" placeholder="academico@institucion.edu.mx" type="email" value="citlali.tlacuilo@cempohualli.edu.mx"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Se requiere dominio acreditado (.edu, .gob, .org o institucional lingüístico).</p>
+</div>
+<!-- Field: Role in Platform (Locked by Policy) -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Rol en plataforma</label>
+<div class="relative flex items-center justify-between h-11 px-4 rounded-xl bg-surface-container-high text-on-surface">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Especialista lingüístico</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm bg-surface-container-lowest px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>Candado de política</span>
+</div>
+</div>
+</div>
+<!-- Field: Dialectal Competence Checkboxes -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Variante(s) de competencia lingüística</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+<!-- Checkbox 1 -->
+<label class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="mt-0.5 w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-medium leading-tight">Náhuatl de Zongolica (Veracruz)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Clave ISO: nhx (Sierra de Zongolica)</span>
+</div>
+</label>
+<!-- Checkbox 2 -->
+<label class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="mt-0.5 w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-medium leading-tight">Náhuatl de la Huasteca</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Claves: nhe / nhw (SLP, Hidalgo, Ver.)</span>
+</div>
+</label>
+<!-- Checkbox 3 -->
+<label class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input class="mt-0.5 w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-medium leading-tight">Náhuatl del Centro</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Claves: nhn (Tlaxcala, Puebla, CDMX)</span>
+</div>
+</label>
+<!-- Checkbox 4 -->
+<label class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input class="mt-0.5 w-4 h-4 rounded text-primary focus:ring-primary accent-primary" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-medium leading-tight">Variante no especificada</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Acreditación general pan-náhuatl</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Field: Maximum Simultaneous Load -->
+<div>
+<div class="flex items-center justify-between mb-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="maxQuota">Carga máxima de asignación simultánea</label>
+<span class="font-label-md text-label-md text-secondary font-bold" id="quota-display">25 dictámenes activos</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="text-label-sm font-label-sm text-on-surface-variant">5</span>
+<input class="w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary" id="maxQuota" max="50" min="5" oninput="document.getElementById('quota-display').textContent = this.value + ' dictámenes activos'" step="5" type="range" value="25"/>
+<span class="text-label-sm font-label-sm text-on-surface-variant">50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Límite operativo para salvaguardar el rigor del análisis acústico y morfológico.</p>
+</div>
+<!-- Field: Administrative Observations -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="adminNotes">Observaciones administrativas</label>
+<textarea class="w-full p-3 rounded-xl bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary placeholder:text-on-surface-variant" id="adminNotes" placeholder="Anotar convenios de colaboración, referencias bibliográficas, avales de la asamblea comunal o números de registro..." rows="3">Acreditada por el Instituto de Investigaciones Lingüísticas. Especial interés en transcripciones de campo de la Sierra Alta.</textarea>
+</div>
+<!-- Notice Banner inside Modal -->
+<div class="p-3.5 bg-surface-container rounded-xl flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-secondary">Aviso de Unificación:</span> Si el correo ya pertenece a un usuario colaborador, se le otorgarán permisos de especialista sin duplicar la cuenta ni requerir re-registro.
+          </p>
+</div>
+</div>
+<!-- Modal Actions (Footer) -->
+<div class="px-space-xl py-space-md bg-surface-container-low/80 flex items-center justify-end gap-space-md">
+<button class="px-space-lg py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" onclick="toggleModal(false)">
+          Cancelar
+        </button>
+<button class="flex items-center gap-2 px-space-xl py-2.5 rounded-xl font-label-lg text-label-lg bg-primary text-on-primary hover:bg-primary-container transition-colors shadow-sm" onclick="submitInvitation()">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Enviar invitación y asignar rol</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function toggleModal(show) {
+    const modal = document.getElementById('invite-modal');
+    if (modal) {
+      if (show) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+  }
+
+  function toggleDrawer(show) {
+    const drawer = document.getElementById('specialist-drawer');
+    if (drawer) {
+      if (show) {
+        drawer.classList.remove('translate-x-full');
+        drawer.classList.add('translate-x-0');
+      } else {
+        drawer.classList.remove('translate-x-0');
+        drawer.classList.add('translate-x-full');
+      }
+    }
+  }
+
+  function submitInvitation() {
+    const email = document.getElementById('instEmail').value;
+    const name = document.getElementById('fullName').value;
+    alert(`Invitación oficial remitida con éxito a ${name} (${email}). Se han configurado los privilegios de peritaje.`);
+    toggleModal(false);
+  }
+
+  function confirmRevocation() {
+    if (confirm("¿Confirmar revocación del rol de especialista? Las glosas asignadas sin finalizar volverán a la cola general.")) {
+      alert("Rol de especialista revocado. El usuario mantiene acceso como colaborador.");
+      toggleDrawer(false);
+    }
+  }
+
+  document.getElementById('open-invite-modal-btn')?.addEventListener('click', () => {
+    toggleModal(true);
+  });
+</script></main></div></body></html>

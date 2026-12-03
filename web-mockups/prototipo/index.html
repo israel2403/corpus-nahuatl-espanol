@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064223">
+  <title>Corpus Náhuatl–Español · Panel de Administración</title>
+  <link rel="icon" href="assets/emblema.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <div id="app" class="app-shell" aria-busy="false">
+    <div id="sidebar-slot"></div>
+    <div class="app-main">
+      <div id="header-slot"></div>
+      <div id="role-banner-slot"></div>
+      <main id="main-content" class="page" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div class="noscript">Este prototipo necesita JavaScript para funcionar. Ejecútalo con <code>python3 -m http.server 4173</code>.</div>
+  </noscript>
+  <script src="./contributions.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

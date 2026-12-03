@@ -1,0 +1,57 @@
+[
+  {
+    "folder": "configuracion-plataforma",
+    "label": "Configuración de la plataforma",
+    "original_zip": "stitch_stylized_green_ui_mockups (10).zip"
+  },
+  {
+    "folder": "panel-administracion",
+    "label": "Panel de administración",
+    "original_zip": "stitch_stylized_green_ui_mockups (1).zip"
+  },
+  {
+    "folder": "gestion-especialistas",
+    "label": "Gestión de especialistas lingüísticos",
+    "original_zip": "stitch_stylized_green_ui_mockups (2).zip"
+  },
+  {
+    "folder": "ficha-especialista",
+    "label": "Dr. Tizoc Hernández Gómez",
+    "original_zip": "stitch_stylized_green_ui_mockups (3).zip"
+  },
+  {
+    "folder": "registros-corpus",
+    "label": "Registros del corpus lingüístico",
+    "original_zip": "stitch_stylized_green_ui_mockups (4).zip"
+  },
+  {
+    "folder": "seguimiento-validaciones",
+    "label": "Seguimiento de validaciones lingüísticas",
+    "original_zip": "stitch_stylized_green_ui_mockups (5).zip"
+  },
+  {
+    "folder": "gestion-catalogos",
+    "label": "Gestión de Catálogos del Corpus",
+    "original_zip": "stitch_stylized_green_ui_mockups (6).zip"
+  },
+  {
+    "folder": "importaciones-datos",
+    "label": "Importaciones de datos y procedencia",
+    "original_zip": "stitch_stylized_green_ui_mockups (7).zip"
+  },
+  {
+    "folder": "directorio-usuarios",
+    "label": "Directorio de usuarios y roles de plataforma",
+    "original_zip": "stitch_stylized_green_ui_mockups (8).zip"
+  },
+  {
+    "folder": "bitacora-auditoria",
+    "label": "Bitácora de actividad y auditoría del sistema",
+    "original_zip": "stitch_stylized_green_ui_mockups (9).zip"
+  },
+  {
+    "folder": "especialistas-acreditados",
+    "label": "Especialistas Acreditados",
+    "original_zip": "stitch_stylized_green_ui_mockups.zip"
+  }
+]

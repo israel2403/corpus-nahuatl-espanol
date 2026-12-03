@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-primary-fixed-variant":"#1a512f","error":"#ba1a1a","inverse-surface":"#27313f","surface-dim":"#d0dbed","on-secondary-fixed":"#00210d","surface-container-highest":"#d9e3f6","on-tertiary-fixed":"#2f1500","on-secondary-container":"#3f6e4c","inverse-on-surface":"#eaf1ff","surface-tint":"#336946","outline-variant":"#c0c9bf","on-surface-variant":"#414941","tertiary-container":"#7b4100","on-tertiary-container":"#ffb272","surface-container-low":"#eff4ff","on-tertiary":"#ffffff","tertiary-fixed-dim":"#ffb77d","on-background":"#121c2a","secondary-fixed":"#bbefc4","secondary-container":"#bbefc4","on-primary":"#ffffff","primary-fixed-dim":"#9ad4a8","surface-container":"#e6eeff","outline":"#717971","primary":"#064223","on-secondary-fixed-variant":"#215031","on-primary-container":"#96cfa4","on-surface":"#121c2a","tertiary-fixed":"#ffdcc3","primary-container":"#245a38","surface":"#f8f9ff","on-error":"#ffffff","surface-bright":"#f8f9ff","secondary-fixed-dim":"#a0d3aa","surface-container-high":"#dee9fc","on-error-container":"#93000a","secondary":"#396847","on-primary-fixed":"#00210e","error-container":"#ffdad6","on-secondary":"#ffffff","inverse-primary":"#9ad4a8","primary-fixed":"#b6f0c3","background":"#f8f9ff","tertiary":"#5a2e00","on-tertiary-fixed-variant":"#6e3900","surface-variant":"#d9e3f6","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-xs":"0.25rem","margin":"1.25rem","gutter":"1rem","space-sm":"0.5rem"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["17px",{"lineHeight":"24px","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"600"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"700"}]}}}};</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><aside class="fixed left-0 top-0 h-screen w-60 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex flex-col min-w-0 leading-tight"><span class="font-label-lg text-label-lg text-primary truncate tracking-tight">Corpus Náhuatl–Español</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase tracking-wider">Panel de Administración</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs rounded bg-surface-container-low flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Servidor de Campo Activo</span></div></div><nav class="flex-1 px-space-sm space-y-1 overflow-y-auto pt-space-xs pb-space-md" data-active-classes="bg-primary text-on-primary font-label-md"><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="resumen" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">dashboard</span><span class="font-label-md text-label-md">Resumen</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="usuarios" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">group</span><span class="font-label-md text-label-md">Usuarios</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">142</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="especialistas" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">verified_user</span><span class="font-label-md text-label-md">Especialistas</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-secondary-fixed text-on-secondary-fixed">28</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="registros-del-corpus" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">menu_book</span><span class="font-label-md text-label-md">Registros del corpus</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-surface-container-high text-on-surface">12.4k</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="validaciones" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">fact_check</span><span class="font-label-md text-label-md">Validaciones</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">84</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="catalogos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">auto_stories</span><span class="font-label-md text-label-md">Catálogos</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="importaciones-de-datos" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">cloud_sync</span><span class="font-label-md text-label-md">Importaciones de datos</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-error-container text-on-error-container">1</span></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="actividad-y-auditoria" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">history</span><span class="font-label-md text-label-md">Actividad y auditoría</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="configuracion" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-on-surface">settings</span><span class="font-label-md text-label-md">Configuración</span></div></a></nav></div><div class="p-space-sm m-space-sm bg-surface-container-low rounded"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">database</span><span class="font-label-sm text-label-sm text-on-surface-variant">Corpus v2.4</span></div><span class="font-label-sm text-label-sm text-secondary font-semibold">Sincronizado</span></div></div></aside><div class="pl-60"><header class="fixed top-0 left-60 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-gutter shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md"><img alt="Stylized Green Mountains and Emblem.png" class="h-8 w-auto object-contain md:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrBNuaUu__P7sOYDdBbUTE8WVs7NsOZ9NiDZZj4P0osmfDMoyamCxvTkkmFNpqH4-RLmT1rJXwVF2sjQhwo_UqbyqLdL8QTrkKUQ4lqp6IeZralG4tZvCKnK3DOtIWny9Dervsi_70QfLGWnFWeFOrQdhRMeV6RQk00EmYYKpZyiMHhqIB6knlbdMEbI3OjWgWjN9NUE0CBKj-r9g9xyzcmvwGwriuVJ_eU2DgSaSRYqp0bRazaHo2AoIQ"/><div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md"><span class="hover:text-on-surface transition-colors cursor-pointer">Plataforma</span><span class="material-symbols-outlined text-[16px]">chevron_right</span><span class="text-on-surface font-semibold">Administración</span></div></div><div class="flex items-center gap-space-md"><div class="relative w-72"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">search</span><input class="w-full h-9 pl-9 pr-4 rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Buscar términos, glosas, variantes..." type="text"/></div><button aria-label="Alertas operativas" class="relative w-9 h-9 flex items-center justify-center rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-xs py-1"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Admin General</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Dr. Arcos</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background px-gutter min-h-screen"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Control Bar / Operational Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pt-space-md pb-space-lg">
+<div class="flex flex-col gap-1 max-w-2xl">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-primary uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          Sistema en Línea
+        </span>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-label-sm text-label-sm font-mono tracking-tight">Nodo: Huasteca-Central-01</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-background tracking-tight">Configuración de la plataforma</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Parámetros del sistema, políticas de corpus, y estado de integraciones técnicas.</p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-end">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex items-center gap-2 font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[18px]">restore</span>
+<span>Revertir</span>
+</button>
+<button class="px-space-lg py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary transition-all shadow-sm flex items-center gap-2 font-label-md text-label-md active:scale-95" id="save-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Guardar cambios de política</span>
+</button>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1.5 rounded-xl mb-space-lg overflow-x-auto shadow-sm">
+<button class="flex items-center gap-2 px-space-md py-2 rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+<span>Matriz de roles y permisos</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+<span>Políticas de metadatos y corpus</span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container">
+<span class="material-symbols-outlined text-[18px]">cloud_sync</span>
+<span>Almacenamiento e integraciones</span>
+<span class="px-1.5 py-0.2 rounded font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed">4 OK</span>
+</button>
+<button class="flex items-center gap-2 px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container">
+<span class="material-symbols-outlined text-[18px]">notifications_active</span>
+<span>Notificaciones administrativas</span>
+</button>
+</div>
+<!-- Layout: 3 Columns on Desktop (2 cols for permissions & policies, 1 col for system topology/status) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Main Column (8 Cols): Matrix and Corpus Policies -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- 1. Matriz de Roles y Permisos -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">vpn_key</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Matriz de Control de Acceso (RBAC)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configuración granular de facultades por rol dentro del flujo de preservación.</p>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">lock</span> Políticas en vigor
+          </span>
+</div>
+<!-- Matrix Table -->
+<div class="overflow-x-auto rounded-lg bg-surface-container-low/50">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high/60 text-on-surface">
+<th class="py-space-sm px-space-md font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Capacidad Operativa</th>
+<th class="py-space-sm px-space-md text-center font-label-md text-label-md">
+<div class="flex flex-col items-center">
+<span class="text-primary font-semibold">Administrador</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">Supervisión Total</span>
+</div>
+</th>
+<th class="py-space-sm px-space-md text-center font-label-md text-label-md">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-semibold">Especialista</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">Dictaminador</span>
+</div>
+</th>
+<th class="py-space-sm px-space-md text-center font-label-md text-label-md">
+<div class="flex flex-col items-center">
+<span class="text-on-surface font-semibold">Colaborador</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">Captura de Campo</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<!-- Item 1 -->
+<tr class="hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Gestión de usuarios y asignación de especialistas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Creación de cuentas, revocación de credenciales de campo y asignación territorial.</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary text-on-primary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</span>
+</td>
+</tr>
+<!-- Item 2 -->
+<tr class="bg-surface-container-lowest/40 hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Aprobación y rechazo lingüístico</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Validación de correspondencia fonética, glosas en español y dictamen formal del corpus.</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant" title="Solo auditoría">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-secondary text-on-secondary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</span>
+</td>
+</tr>
+<!-- Item 3 -->
+<tr class="hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Creación y fusión de etiquetas dialectales</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Definición de taxones morfológicos, unificación de etiquetas duplicadas y variantes regionales.</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary text-on-primary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant" title="Sugerencia de fusión">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</span>
+</td>
+</tr>
+<!-- Item 4 -->
+<tr class="bg-surface-container-lowest/40 hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Asignación de etiquetas a registros</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Asociación de temas semánticos (fauna, ritualidad, toponimia) a grabaciones dictaminadas.</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-secondary text-on-secondary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</span>
+</td>
+</tr>
+<!-- Item 5 -->
+<tr class="hover:bg-surface-container-lowest/80 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Grabación y sincronización de audio</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Uso de la grabadora móvil en campo, almacenamiento offline y sincronización con servidor.</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-surface-container-high text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-secondary/20 text-secondary">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary text-on-primary shadow-xs">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between p-space-sm bg-surface-container-low rounded-lg gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">info</span>
+<span>Los cambios en la matriz requieren reinicio de token de sesión para usuarios móviles concurrentes.</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-semibold hover:underline" type="button">
+            Exportar matriz auditada (.CSV)
+          </button>
+</div>
+</section>
+<!-- 2. Políticas de Metadatos y Corpus -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">policy</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Políticas de Preservación y Corpus</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Reglas automáticas de integridad para el ciclo de vida de los registros bilingües.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Regla 1: Unicidad de ID Persistente -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Identificador Canónico</span>
+<span class="font-label-lg text-label-lg text-on-surface">ID Persistente por Grabación</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Forzado</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Genera hashes criptográficos (SHA-256) combinando timestamp UTC, ID de dispositivo y huella acústica inicial para prevenir colisiones en sincronización offline.
+            </p>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-mono text-label-sm text-label-sm bg-surface-container px-2 py-1 rounded text-on-surface">ARK:/87293/cpt-nah-...</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" disabled="" type="checkbox"/>
+<div class="w-9 h-5 bg-primary peer-checked:bg-primary rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary after:rounded-full after:h-4 after:w-4 after:transition-all"></div>
+</label>
+</div>
+</div>
+<!-- Regla 2: Retención de Audios Descartados -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-bold tracking-wider">Higiene de Campo</span>
+<span class="font-label-lg text-label-lg text-on-surface">Retención de Audios Descartados</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Local (14 días)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Las tomas fallidas o rechazadas por el hablante no se envían a la nube de preservación, pero se resguardan cifradas localmente ante auditorías comunitarias.
+            </p>
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Purgar tras: <strong>14 días naturales</strong></span>
+<button class="text-primary font-label-md text-label-md hover:underline flex items-center gap-1" type="button">
+<span>Modificar</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Idiomas Soportados y Variantes Náhuatl -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center justify-between flex-wrap gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Alcance Sociolingüístico</span>
+<h3 class="font-label-lg text-label-lg text-on-surface">Idiomas Soportados y Variantes Estandarizadas</h3>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+<span>Añadir variante dialectal</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm pt-space-xs">
+<!-- Idioma 1 -->
+<div class="p-space-sm bg-surface-container-lowest rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Náhuatl de la Huasteca</span>
+<span class="font-mono text-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface">nhe</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ISO 639-3 • 8,420 registros validados</span>
+<div class="flex items-center gap-1 mt-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Ortografía SEP / INALI activa</span>
+</div>
+</div>
+<!-- Idioma 2 -->
+<div class="p-space-sm bg-surface-container-lowest rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Náhuatl de la Sierra Norte</span>
+<span class="font-mono text-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface">ncx</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ISO 639-3 • 2,910 registros validados</span>
+<div class="flex items-center gap-1 mt-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Filtro ortográfico clásico</span>
+</div>
+</div>
+<!-- Idioma 3 -->
+<div class="p-space-sm bg-surface-container-lowest rounded-lg flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Español de Referencia</span>
+<span class="font-mono text-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface">spa-MX</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Glosas canónicas y traducción libre</span>
+<div class="flex items-center gap-1 mt-1 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">translate</span>
+<span>Corpus de alineación habilitado</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Field Photo Integration: Cultural Context of Corpus Work -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md flex flex-col md:flex-row items-center gap-space-md">
+<div class="w-full md:w-36 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A Mexican indigenous linguistics fieldwork session outdoors in a rural pine-mountain village with native elder and bilingual researcher reviewing acoustic wave recordings on a rugged tablet, surrounded by green lush vegetation under soft overcast highland light, calm reverent documentary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6HCTBu-imx_wKrrtz9XhUaeR6RkTEl-T-wD0-bNtmYxuSflDGD61iyDIyGWuAMKYzl7Kod6HRv5BOQgiFGmxRzU51X7RWT2U3JT_hdkRbz2CIjprOzgCZsTlG9NZIwAvpjALFhJGQIapU-HRQ5W_QG5m72-VXQuCySnfiP8RLT53GZ0pEtOrEdV_ApQJ-zsgxr-_hWA8tTpqpsE1ZEKW_CqWQ9YRUZl1ltDUQGPQ"/>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Protocolo de Consentimiento Informado</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Licencia CC-BY-NC-SA 4.0</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Todo hablante colaborador debe firmar digital o vocalmente el consentimiento de preservación antes de habilitar la ingesta en el clúster central del corpus.
+            </p>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column (4 Cols): Arquitectura y Estado de Integraciones -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Panel de Estado de Integraciones del Backend -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">dns</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Topología Técnica</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Servicios del proyecto de tesis</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container text-on-surface-variant transition-all" id="refresh-services" title="Verificar latencia" type="button">
+<span class="material-symbols-outlined text-[20px]">sync</span>
+</button>
+</div>
+<!-- Latency / Health Overview Card -->
+<div class="p-space-md rounded-xl bg-primary text-on-primary flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container font-semibold">Salud Global del Clúster</span>
+<span class="font-label-sm text-label-sm bg-primary-container px-2 py-0.5 rounded text-on-primary font-mono">100% SLA</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg font-bold">24 ms</span>
+<span class="font-body-sm text-body-sm text-on-primary-container">latencia media entre nodos</span>
+</div>
+<!-- Sparkline representation of server ping -->
+<div class="w-full pt-1">
+<div class="flex justify-between items-center text-[10px] text-on-primary-container mb-1">
+<span>00:00</span>
+<span>Historial 24h</span>
+<span>Ahora</span>
+</div>
+<svg class="w-full h-8 overflow-visible" fill="none" viewbox="0 0 200 30">
+<path class="text-secondary-fixed" d="M0 24 L25 20 L50 25 L75 14 L100 18 L125 10 L150 15 L175 8 L200 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<circle class="fill-secondary-fixed" cx="200" cy="12" r="3.5"></circle>
+</svg>
+</div>
+</div>
+<!-- List of Microservices & Data Stores -->
+<div class="flex flex-col gap-space-sm">
+<!-- Componente 1: Identidad -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1.5 transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Servicio de Identidad</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container">Operativo</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm pl-4">
+<span>Spring Boot 3.2 / PostgreSQL 16</span>
+<span class="font-mono text-label-sm text-label-sm">18ms • v1.4.2</span>
+</div>
+</div>
+<!-- Componente 2: Procesamiento Lingüístico -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1.5 transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">API Procesamiento Lingüístico</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container">Operativo</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm pl-4">
+<span>Python 3.11 / Django 5.0 (ASR)</span>
+<span class="font-mono text-label-sm text-label-sm">34ms • v2.1.0</span>
+</div>
+</div>
+<!-- Componente 3: Metadatos MongoDB -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1.5 transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Almacén de Metadatos</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container">Operativo</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm pl-4">
+<span>MongoDB Enterprise (JSON-LD)</span>
+<span class="font-mono text-label-sm text-label-sm">12ms • v7.0</span>
+</div>
+</div>
+<!-- Componente 4: Almacén de Objetos MinIO -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-2 transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Almacén de Objetos (Audio)</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container">Operativo</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm pl-4">
+<span>MinIO / Protocolo S3 Compatible</span>
+<span class="font-mono text-label-sm text-label-sm">29ms</span>
+</div>
+<!-- Progress Bar of MinIO Storage -->
+<div class="pl-4 pr-1 flex flex-col gap-1">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface font-semibold">14.2 GB utilizados</span>
+<span class="text-on-surface-variant">de 100 GB (14%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 14.2%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Research Server Node Info -->
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-highest/60 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">memory</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Instancia de Cómputo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8 vCPU • 32 GB RAM (Cluster UNAM)</span>
+</div>
+</div>
+<span class="font-mono text-label-sm text-label-sm text-secondary font-bold">99.98% uptime</span>
+</div>
+</section>
+<!-- Quick Action / Diagnostic Log Snippet -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg text-on-surface">Bitácora Rápida de Integración</h3>
+<span class="font-mono text-label-sm text-label-sm text-on-surface-variant">systemd</span>
+</div>
+<div class="bg-inverse-surface text-inverse-on-surface p-space-sm rounded-lg font-mono text-[11px] leading-relaxed flex flex-col gap-1 select-all overflow-x-auto">
+<div><span class="text-primary-fixed-dim">[OK]</span> 14:32:01 minio: bucket 'corpus-audio-raw' synced</div>
+<div><span class="text-primary-fixed-dim">[OK]</span> 14:32:05 django-asr: wav to flac transcoder warm</div>
+<div><span class="text-primary-fixed-dim">[OK]</span> 14:32:18 mongodb: replica set healthy, 0 lag</div>
+<div class="text-secondary-fixed-dim"><span class="text-secondary-fixed">•</span> 14:33:00 heartbeat sent from node-huasteca</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Notification Toast for Save Action (Hidden by default, triggered via JS) -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 ease-out bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-xl flex items-center gap-space-sm" id="save-toast">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">done_all</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-inverse-on-surface">Políticas actualizadas</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/80">Cambios guardados en MongoDB y propagados al clúster de autenticación.</span>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const saveBtn = document.getElementById('save-btn');
+    const toast = document.getElementById('save-toast');
+    const refreshBtn = document.getElementById('refresh-services');
+
+    if (saveBtn && toast) {
+      saveBtn.addEventListener('click', () => {
+        const originalText = saveBtn.innerHTML;
+        saveBtn.disabled = true;
+        saveBtn.innerHTML = `
+          <span class="inline-block w-4 h-4 border-2 border-on-primary border-t-transparent rounded-full animate-spin"></span>
+          <span>Propagando...</span>
+        `;
+        
+        setTimeout(() => {
+          saveBtn.disabled = false;
+          saveBtn.innerHTML = originalText;
+          
+          // Show toast
+          toast.classList.remove('translate-y-24', 'opacity-0');
+          toast.classList.add('translate-y-0', 'opacity-100');
+
+          setTimeout(() => {
+            toast.classList.add('translate-y-24', 'opacity-0');
+            toast.classList.remove('translate-y-0', 'opacity-100');
+          }, 3500);
+        }, 600);
+      });
+    }
+
+    if (refreshBtn) {
+      refreshBtn.addEventListener('click', () => {
+        refreshBtn.classList.add('animate-spin');
+        setTimeout(() => {
+          refreshBtn.classList.remove('animate-spin');
+        }, 800);
+      });
+    }
+  })();
+</script></main></div></body></html>
