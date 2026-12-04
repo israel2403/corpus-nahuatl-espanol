@@ -57,6 +57,8 @@ let loginEmail = '';
 const contributions = window.CorpusContributions;
 const maxTakes = contributions.requiredTakes;
 let uploading = false;
+let recording;
+const inCapture = () => route === 'ready' || route === 'captureReview';
 const canSync = item => takesOf(item).length === maxTakes && takesOf(item).every(take => take.audioId);
 function refreshContributions() {
   for (const item of contributions.list()) {
@@ -160,6 +162,7 @@ function root(next, selected = 'Todos') {
   redraw(true);
 }
 function redraw(move = false) {
+  if (!inCapture()) cancelRecording();
   if (move) {
     stopPlayback();
   }
@@ -332,7 +335,7 @@ function takeList(item, editable = true, review = false) {
     const key = (item.id || 'draft') + '-take-' + number;
     return `<div class="tint stack"><div class="row between"><h3>Toma ${number}</h3>
       ${editable ? round('Eliminar toma ' + number,'delete-take:' + index,'trash','danger') : ''}</div>
-      ${take.audioId ? `<button type="button" class="btn" data-audio-file="${esc(take.audioId)}" aria-label="Cargar audio de la toma ${number}">Cargar audio · ${esc(take.name)}</button>` : player({...take,id:key})}
+      ${take.audioId ? `<button type="button" class="btn${editable ? ' secondary' : ''}" data-audio-file="${esc(take.audioId)}" aria-label="Escuchar toma ${number}">${editable ? icon('play') + 'Escuchar toma ' + number : 'Cargar audio · ' + esc(take.name)}</button>` : player({...take,id:key})}
       ${review ? takeReview(take,index) : take.correction ? `<p>${esc(take.correction.reason)}</p><label>Reemplazar toma ${number}<input type="file" accept="audio/*" data-replace-take="${index}"></label>` : ''}</div>`;
   }).join('');
 }
@@ -341,15 +344,144 @@ function capture() {
   const draft = state.draft;
   const count = takesOf(draft).length;
   return `<div class="stack center">${pill(draft.type + ' · ' + draft.category)}
-    ${title(draft.nahuatl, 'Sube tres pronunciaciones independientes de la misma palabra o frase.')}</div>
+    ${title(draft.nahuatl, 'Graba tres pronunciaciones independientes de la misma palabra o frase.')}</div>
     <div class="card stack"><label for="takes-progress">${count} de ${maxTakes} grabaciones</label>
       <progress id="takes-progress" max="${maxTakes}" value="${count}"></progress>
       ${takeList(draft)}
-      ${count < maxTakes ? `<label for="take-file">Seleccionar archivo para la toma ${count + 1}</label>
-        <input id="take-file" type="file" accept="audio/*" ${uploading ? 'disabled' : ''}>
+      ${count < maxTakes ? `
+        ${recording?.phase === 'active' ? `<div class="tint stack center recording-preview">
+          <strong role="status">${icon('mic')} Grabando toma ${count + 1}</strong>
+          ${wave()}
+        </div>${button('Detener grabación','stop-recording','danger','stop')}` :
+          button(recording?.phase === 'requesting' ? 'Esperando acceso al micrófono…' :
+            recording ? 'Guardando toma…' : 'Grabar toma ' + (count + 1), 'start-recording','primary','mic',
+            recording ? 'disabled' : '')}
         <p class="muted">Pronuncia de forma natural y conserva las mismas condiciones de grabación.</p>`
-        : button('Guardar las tres tomas','save-record','primary','check')}</div>
+        : button('Registrar las tres tomas','save-record','primary','check')}</div>
     ${button('Cancelar captura','cancel-capture','text')}`;
+}
+
+function cancelRecording() {
+  const session = recording;
+  recording = undefined;
+  session?.stopPreview?.();
+  if (session?.recorder?.state === 'recording') session.recorder.stop();
+  session?.stream?.getTracks().forEach(track => track.stop());
+}
+
+function monitorMicrophone(stream) {
+  if (!window.AudioContext || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const context = new AudioContext();
+  const analyser = context.createAnalyser();
+  analyser.fftSize = 512;
+  const source = context.createMediaStreamSource(stream);
+  source.connect(analyser);
+  const samples = new Float32Array(analyser.fftSize);
+  let frame;
+
+  function update() {
+    analyser.getFloatTimeDomainData(samples);
+    const bars = screen.querySelectorAll('.recording-preview .wave i');
+    const samplesPerBar = Math.floor(samples.length / Math.max(1,bars.length));
+    bars.forEach((bar,index) => {
+      const offset = index * samplesPerBar;
+      let peak = 0;
+      for (let sample = offset; sample < offset + samplesPerBar; sample++) {
+        peak = Math.max(peak,Math.abs(samples[sample]));
+      }
+      bar.style.transform = `scaleY(${Math.min(1,0.18 + peak * 4)})`;
+    });
+    frame = requestAnimationFrame(update);
+  }
+  frame = requestAnimationFrame(update);
+  context.resume().catch(() => {});
+  return () => {
+    cancelAnimationFrame(frame);
+    source.disconnect();
+    context.close().catch(() => {});
+  };
+}
+
+async function startRecording() {
+  const draft = state.draft;
+  if (!inCapture() || recording || takesOf(draft).length >= maxTakes) return;
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+    return toast('La grabación requiere un navegador compatible y acceso al micrófono.');
+  }
+  const session = recording = {phase:'requesting'};
+  redraw();
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    if (recording !== session) {
+      stream.getTracks().forEach(track => track.stop());
+      return;
+    }
+    session.stream = stream;
+    const recorder = session.recorder = new MediaRecorder(stream);
+    const chunks = [];
+    recorder.ondataavailable = event => {
+      if (event.data.size) chunks.push(event.data);
+    };
+    recorder.onerror = () => {
+      if (recording !== session) return;
+      cancelRecording();
+      redraw();
+      toast('Se interrumpió la grabación. Intenta grabar la toma de nuevo.');
+    };
+    recorder.onstop = async () => {
+      stream.getTracks().forEach(track => track.stop());
+      if (recording !== session) return;
+      session.stopPreview?.();
+      session.stopPreview = undefined;
+      const duration = ((session.stoppedAt ?? performance.now()) - session.startedAt) / 1000;
+      session.phase = 'saving';
+      redraw();
+      try {
+        const type = chunks[0]?.type || recorder.mimeType;
+        const extension = type.split(/[\/;]/)[1];
+        const file = new File(chunks, 'grabacion.' + extension, {type});
+        const take = await contributions.saveAudio(file, duration);
+        if (recording !== session) return;
+        const takes = takesOf(draft);
+        if (takes.some(other => other.audioId === take.audioId)) {
+          throw new Error('Esta grabación ya corresponde a una toma. Graba otra pronunciación.');
+        }
+        draft.takes = [...takes,take];
+        save();
+      } catch (error) {
+        if (recording === session) toast(error.message);
+      } finally {
+        if (recording === session) {
+          recording = undefined;
+          redraw();
+          screen.querySelector('[data-action="start-recording"], [data-action="save-record"]')?.focus();
+        }
+      }
+    };
+    recorder.start();
+    session.startedAt = performance.now();
+    session.phase = 'active';
+    try {
+      session.stopPreview = monitorMicrophone(stream);
+    } catch {
+      // The recorder can continue if audio visualization is unavailable.
+    }
+    redraw();
+    screen.querySelector('[data-action="stop-recording"]')?.focus();
+  } catch {
+    if (recording !== session) return;
+    cancelRecording();
+    redraw();
+    toast('No se pudo iniciar la grabación. Revisa el permiso del micrófono e inténtalo de nuevo.');
+  }
+}
+
+function stopRecording() {
+  if (recording?.phase !== 'active') return;
+  recording.stoppedAt = performance.now();
+  recording.phase = 'saving';
+  recording.recorder.stop();
+  redraw();
 }
 function details() {
   const item = current();
@@ -613,9 +745,11 @@ const actions = {
   new:() => { state.draft = {}; save(); if (route === 'saved') root('home'); navigate('type'); },
   type:value => { state.draft.type = value; save(); redraw(); screen.querySelector('[aria-pressed=true]').focus(); },
   metadata:() => navigate('metadata'),
+  'start-recording':startRecording,
+  'stop-recording':stopRecording,
   'save-record':persistRecording,
   'delete-take':value => modal('¿Eliminar toma ' + (Number(value) + 1) + '?',
-    'Podrás seleccionar otro archivo para completar las tres tomas.', 'confirm-delete-take:' + value, 'Eliminar toma', 'danger'),
+    'Podrás grabar otra toma para completar el grupo.', 'confirm-delete-take:' + value, 'Eliminar toma', 'danger'),
   'confirm-delete-take':value => {
     dialog.close();
     state.draft.takes = takesOf(state.draft).filter((take,index) => index !== Number(value));
@@ -682,7 +816,7 @@ screen.addEventListener('input',event => {
 });
 screen.addEventListener('change',event => {
   const input = event.target;
-  if (input.id === 'take-file' || input.dataset.replaceTake != null) {
+  if (input.dataset.replaceTake != null) {
     if (input.files[0]) loadTake(input);
     return;
   }
@@ -749,10 +883,8 @@ screen.addEventListener('submit',event => {
 
 async function loadTake(input) {
   if (uploading) return;
-  const replacement = input.dataset.replaceTake != null;
   const index = Number(input.dataset.replaceTake);
-  const draft = state.draft;
-  const item = replacement ? current() : draft;
+  const item = current();
   const original = takesOf(item)[index];
   uploading = true;
   input.disabled = true;
@@ -762,19 +894,14 @@ async function loadTake(input) {
     if (takes.some(other => other.audioId === take.audioId)) {
       throw new Error('Ese archivo ya corresponde a una toma. Selecciona otra grabación.');
     }
-    if (replacement) {
-      const latest = contributions.list().find(record => record.id === item.id);
-      if (latest?.takes[index]?.audioId !== original.audioId || !latest.takes[index].correction) {
-        throw new Error('La revisión cambió. Vuelve a abrir el registro.');
-      }
-      latest.takes[index] = take;
-      latest.history.push({status:'Toma reemplazada',takeNumber:index + 1,at:Date.now()});
-      contributions.publish(latest);
-      refreshContributions();
-    } else {
-      if (state.draft !== draft || takes.length >= maxTakes) return;
-      draft.takes = [...takes,take];
+    const latest = contributions.list().find(record => record.id === item.id);
+    if (latest?.takes[index]?.audioId !== original.audioId || !latest.takes[index].correction) {
+      throw new Error('La revisión cambió. Vuelve a abrir el registro.');
     }
+    latest.takes[index] = take;
+    latest.history.push({status:'Toma reemplazada',takeNumber:index + 1,at:Date.now()});
+    contributions.publish(latest);
+    refreshContributions();
     save();
     redraw();
   } catch (error) {
@@ -783,11 +910,10 @@ async function loadTake(input) {
   } finally {
     uploading = false;
     input.disabled = false;
-    const currentInput = screen.querySelector('#take-file');
-    if (currentInput) currentInput.disabled = false;
   }
 }
 
+window.addEventListener('pagehide', cancelRecording);
 window.addEventListener('storage', event => {
   if (!event.key?.startsWith(contributions.prefix)) return;
   refreshContributions();

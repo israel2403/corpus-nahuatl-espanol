@@ -17,11 +17,13 @@ Mantén abierta la terminal y abre estas páginas en el mismo navegador:
 - [Vista de colaborador](http://127.0.0.1:4173/mockups/prototipos/colaborador.html)
 - [Vista de especialista](http://127.0.0.1:4173/mockups/prototipos/especialista.html)
 
+Si ves **Directory listing for /**, abre el enlace completo del panel. La ruta `/web-mockups/prototipo/` carga la aplicación y `#/panel-administracion` selecciona el panel dentro de ella.
+
 Usa la misma dirección y el mismo puerto en las tres vistas para que compartan el corpus local. Si el puerto está ocupado, cámbialo tanto en el comando como en los enlaces. Presiona **Ctrl+C** en la terminal para detener el servidor.
 
 ## Probar el flujo de tres tomas
 
-1. Entra como **Colaborador 1**. Crea una palabra o frase y sube tres grabaciones independientes en un formato que tu navegador pueda reproducir. Cada toma se puede escuchar antes de guardar. El sistema detecta archivos idénticos por su contenido.
+1. Entra como **Colaborador 1**. Crea una palabra o frase, permite el acceso al micrófono y graba tres tomas independientes. Puedes escuchar o eliminar cada toma. Cuando tengas las tres, pulsa **Registrar las tres tomas**.
 2. Guarda el conjunto y pulsa **Sincronizar registro**. En **Registros del corpus** aparece una aportación con el identificador del colaborador, **3/3 tomas** y el progreso de validación. En **Seguimiento de validaciones** se puede consultar el mismo conjunto.
 3. Entra como **Especialista**. Abre el registro en la cola, escucha las tres tomas y emite un dictamen para cada una. Comprueba que el audio sea inteligible, corresponda al texto y esté libre de cortes o ruido que impidan revisarlo. Si solicitas una corrección, indica cuál es el problema. El colaborador puede reemplazar esa toma y conservar las otras dos.
 4. Consulta de nuevo el panel o exporta el CSV. El conjunto se aprueba al tener tres tomas correctas. Repite la prueba como **Colaborador 2** con la misma expresión para ver dos aportaciones separadas.

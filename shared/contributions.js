@@ -46,7 +46,7 @@ window.CorpusContributions = (() => {
     });
   }
 
-  async function saveAudio(file) {
+  async function saveAudio(file, recordedDuration) {
     if (!file.size || !file.type.startsWith('audio/')) throw new Error('Selecciona un archivo de audio válido.');
     const url = URL.createObjectURL(file);
     const audio = new Audio();
@@ -55,8 +55,11 @@ window.CorpusContributions = (() => {
     try {
       duration = await new Promise((resolve, reject) => {
         const invalid = () => reject(new Error('No se pudo leer la duración del audio.'));
-        audio.onloadedmetadata = () => Number.isFinite(audio.duration) && audio.duration > 0
-          ? resolve(audio.duration) : invalid();
+        audio.onloadedmetadata = () => {
+          const seconds = Number.isFinite(audio.duration) ? audio.duration : recordedDuration;
+          if (Number.isFinite(seconds) && seconds > 0) resolve(seconds);
+          else invalid();
+        };
         audio.onerror = invalid;
         timer = setTimeout(invalid, 8000);
         audio.preload = 'metadata';
